@@ -1,0 +1,1 @@
+Basically, [[Adiabatic Process]] and [[Quasistatic Process]] happening together.

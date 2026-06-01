@@ -1,0 +1,1 @@
+> The universal operator for finding the total energy of any physical system

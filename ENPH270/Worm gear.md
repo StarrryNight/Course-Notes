@@ -1,0 +1,2 @@
+![[Pasted image 20260421174151.png]]
+Since it reduces speed dramatically, bevel gear should be used in general for power redirection. Use worm gear when speed needs to be reduced or locking motion needed

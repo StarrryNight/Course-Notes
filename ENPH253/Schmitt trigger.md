@@ -1,0 +1,1 @@
+A switching device with hysteresis. Hysteresis just means we have separated thresholds for rising and falling.

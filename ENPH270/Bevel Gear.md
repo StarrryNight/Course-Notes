@@ -1,0 +1,1 @@
+![[Pasted image 20260421174220.png]]Use as the most efficient way to redirect power 90 degrees

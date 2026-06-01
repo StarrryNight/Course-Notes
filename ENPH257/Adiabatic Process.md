@@ -1,0 +1,8 @@
+We keeping the heat zero in the process
+### Change in [[State Variables]]
+| State Variable             | Equation                              | Derivation                                         | Implication                                                                                                  |
+| -------------------------- | ------------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Q                          | Q=0                                   | Definition                                         |                                                                                                              |
+| $\Delta U$                 | $\Delta U = -\Delta W$                | Q = 0                                              |                                                                                                              |
+| If quasistatic, $\Delta U$ | $\Delta U = PdV$, we can use integral | This is because in quasistatic we can use pressure | Connecting to [[Thermodynamic Identity]], that means $\Delta S$ is 0<br>This is just [[Isoentropic Process]] |
+|                            |                                       |                                                    |                                                                                                              |

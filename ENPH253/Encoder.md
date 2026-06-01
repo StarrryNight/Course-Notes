@@ -1,0 +1,1 @@
+Produces quadrature output to detect (count) direction

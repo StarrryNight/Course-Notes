@@ -1,0 +1,1 @@
+Applying the operator gives the eigen functions of the schrodinger's equation, giving us different quantities

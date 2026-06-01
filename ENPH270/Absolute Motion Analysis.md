@@ -1,0 +1,1 @@
+Find a formula representing position of a specific point, then differnetiate it to get vel and accleration

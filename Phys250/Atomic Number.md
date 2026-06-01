@@ -1,0 +1,4 @@
+- Atomic number is first found by sorting elements
+	- Ratio is around 2.5 of atomic weight
+	- Anode Rays found isotopes
+	- Mass Spectrometry confirms

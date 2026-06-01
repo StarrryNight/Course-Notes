@@ -1,0 +1,2 @@
+![[Pasted image 20260507144808.png]]
+We want to set normally closed/normally opened based on what state the switch is on most of the time. If it is open most of the time and it closed some time, set it as normally open, so only closed moments will draw current. Same vice versa.

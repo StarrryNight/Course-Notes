@@ -1,0 +1,1 @@
+Capacitor connected to ground to denoise. Effectively acts as a low pass filter.`1

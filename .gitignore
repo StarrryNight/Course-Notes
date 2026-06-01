@@ -1,0 +1,14 @@
+# Obsidian workspace files
+.obsidian/
+
+# Images (pasted screenshots — too large, don't render on GitHub anyway)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+
+# OS noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+- Using oxygen gives out more integer numbers for other elements
+	- We can use this to calculate the mass of any elements
+		- [[Iron Wool Oxidation]]
+		- [[Heat Capacity per Gram]]

@@ -1,0 +1,1 @@
+## $\frac{N\cdot Area\cdot v \cdot \Delta t}{6V}$

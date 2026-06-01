@@ -1,0 +1,1 @@
+Not quasistatic if the piston is massless becuase that would mean the piston is acceelerating in infinite speed (under a force). 
